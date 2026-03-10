@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="eu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PowerFuel - Produktuak</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg bg-dark navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">PowerFuel</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menua">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menua">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Hasiera</a></li>
+        <li class="nav-item"><a class="nav-link active" href="produktuak.html">Produktuak</a></li>
+        <li class="nav-item"><a class="nav-link" href="kontaktua.html">Kontaktua</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="container my-5">
+  <h1 class="fw-bold mb-4 text-center">Produktuak</h1>
+
+  <div class="row g-4">
+
+    <div class="col-12 col-md-4">
+      <div class="card h-100">
+        <img src="https://i5.walmartimages.com.mx/mg/gm/1p/images/product-images/img_large/00750303617155l.jpg" class="card-img-top" alt="Whey Proteina">
+        <div class="card-body">
+          <h5 class="card-title">Whey Proteina</h5>
+          <p class="card-text">Muskulu masa handitzeko eta berreskurapena azkartzeko.</p>
+          <p class="fw-bold">54,99€</p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalWhey">
+            Xehetasunak ikusi
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-4">
+      <div class="card h-100">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.hxT76eKx5ajBH_DGRBCkQwHaHa?pid=Api&P=0&h=180" class="card-img-top" alt="Kreatina">
+        <div class="card-body">
+          <h5 class="card-title">Kreatina</h5>
+          <p class="card-text">Indarra eta potentzia handitzeko osagarri klasikoa.</p>
+          <p class="fw-bold">19,99€</p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalKreatina">
+            Xehetasunak ikusi
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-4">
+      <div class="card h-100">
+        <img src="https://m.media-amazon.com/images/I/713LlQRlNUL._AC_SL1500_.jpg" class="card-img-top" alt="Pre-Workout">
+        <div class="card-body">
+          <h5 class="card-title">Pre-Workout</h5>
+          <p class="card-text">Energia eta kontzentrazioa entrenamendu aurretik.</p>
+          <p class="fw-bold">29,99€</p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalPre">
+            Xehetasunak ikusi
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- LEHIO MODALAK -->
+<div class="modal fade" id="modalWhey" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Whey Proteina - Xehetasunak</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        2kg proteina kalitatezkoa. Entrenamendu ondoren aproposa.
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalKreatina" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Kreatina - Xehetasunak</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        300g ontzia. Indarra eta errendimendua hobetzeko.
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalPre" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Pre-Workout - Xehetasunak</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        Energia handitzeko formula. Entrenamendu aurretik hartu.
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
